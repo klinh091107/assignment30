@@ -1,0 +1,134 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+    margin: 0;
+    background: #140735;
+    color: #c0c6ce;
+}
+
+header {
+    color: #ff2d8d; 
+    font-weight: 800;
+    font-size: 36px;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+header::after {
+    content: "";
+    display: block;
+    width: 80%;              
+    height: 2px;
+    margin: 15px auto 0;    
+    background: linear-gradient(to right, #ff2d8d, #6a5cff);
+}
+
+p {
+    margin-top: 40px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-top: 20px;
+    padding-left: 20px;
+    font-size: 19px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 63%;
+    margin: 40px auto;          
+    border-collapse: collapse;  
+    font-size: 19px;
+}
+
+/*Border*/
+th, td {
+    border: 1px solid #555;
+    padding: 12px;
+}
+
+/* Header*/
+th {
+    background-color: #1f1247;
+    color: #ff2d8d;
+    text-align: center;
+}
+
+/* Certification colum*/
+td:first-child {
+    text-align: left;
+}
+
+/* Remain colum*/
+td:nth-child(2),
+td:nth-child(3) {
+    text-align: center;
+}
+
+tfoot td {
+  background: #1f0a4d;
+  text-align: center !important;
+}
+
+footer {
+    background-color: #0b0120;
+    color: #ebe0d4;
+    padding: 20px 30px;
+    margin-top: 40px;
+    text-align: left; 
+}
+
+footer p,
+footer a {
+    display: block; 
+    margin: 5px 0;
+    color: white;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    header {
+        font-size: 23px;
+    }
+
+    p, ul {
+        font-size: 17px;
+    }
+
+    table {
+        font-size: 15px;
+    }
+}
+
+body {
+    opacity: 0;
+    animation: fadeIn 0.9s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}

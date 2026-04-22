@@ -1,0 +1,171 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+    background: #140735;
+    color: #b3bcc8;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    color: #ff2d8d; 
+    font-weight: 800;
+    font-size: 36px;
+    text-align: center;
+    padding: 33px 0;
+}
+
+main {
+    flex: 1;
+}
+
+/* TEXT */
+p {
+    max-width: 85%;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #c0c6ce;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    gap: 20px;
+
+    flex: 1;
+    padding: 40px 20px;
+}
+
+/* BOX */
+.box {
+    width: 100%;
+    max-width: 360px;
+    height: 220px;
+
+    border-radius: 20px;
+    background: #140528;
+    color: #e8e2e5;
+
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    text-decoration: none;
+
+    position: relative; 
+}
+
+/* IMAGE */
+.box img {
+    width: 100px;
+    height: 80px;
+    margin-bottom: 10px;
+    border: 1px solid white;
+}
+
+/* TEXT */
+.box p {
+    margin: 0;
+    font-size: 20px;
+}
+
+.box p.note {
+    font-size: 15px;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+/* BORDER GRADIENT */
+.box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff00cc, #7a00ff, #00cfff);
+
+    -webkit-mask: 
+        linear-gradient(#000 0 0) content-box, 
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+}
+
+/* GLOW */
+.box::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff00cc, #7a00ff, #00cfff);
+    filter: blur(20px);
+    opacity: 0;
+    transition: 0.3s;
+    z-index: -1;
+}
+
+/* HOVER */
+.box:hover {
+    transform: translateY(-6px) scale(1.05);
+}
+
+.box:hover::after {
+    opacity: 0.7;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* FOOTER */
+footer {
+    background-color: #0b0120;
+    color: #ebe0d4;
+
+    padding: 20px 30px;
+    margin-top: auto; 
+    
+    width: 100%;
+}
+
+footer p,
+footer a {
+    display: block;
+    margin: 5px 0;
+    color: white;
+    font-size: 15px;
+    
+}
+
+/* FADE IN */
+body {
+    opacity: 0;
+    animation: fadeIn 0.9s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
